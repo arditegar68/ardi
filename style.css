@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ddd;
+    color: #111;
+}
+
+/* HEADER */
+header {
+    max-width: 700px;
+    margin: 28px auto 0;
+    padding: 40px 15px;
+    text-align: center;
+    background-color: #e3133b;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+header p {
+    font-size: 22px;
+    margin-top: 25px;
+}
+
+/* MENU */
+nav {
+    max-width: 700px;
+    margin: auto;
+    background-color: #ff8c00;
+}
+
+nav a {
+    display: block;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a:first-child {
+    background-color: red;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* BAGIAN UTAMA */
+main {
+    max-width: 700px;
+    margin: auto;
+    padding: 25px 20px;
+    background-color: #eee;
+}
+
+/* PEMESANAN */
+.pemesanan,
+.card,
+.jadwal,
+.berita {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 28px;
+}
+
+.pemesanan h2,
+.jadwal > h2,
+.berita > h2 {
+    margin: -20px -20px 20px;
+    padding: 18px;
+    text-align: center;
+    color: white;
+    background-color: #e3133b;
+    font-size: 30px;
+}
+
+.pemesanan p {
+    font-size: 21px;
+    line-height: 1.4;
+}
+
+/* TOMBOL */
+button,
+.button {
+    display: inline-block;
+    padding: 16px 28px;
+    border: none;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.orange {
+    background-color: #ff8c00;
+}
+
+button:hover,
+.button:hover {
+    opacity: 0.8;
+}
+
+/* PRODUK */
+.card h2 {
+    text-align: center;
+    color: #c9153b;
+    font-size: 26px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+}
+
+.card p {
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+/* JADWAL */
+.jadwal h3 {
+    font-size: 25px;
+}
+
+.jadwal p {
+    text-align: center;
+    font-size: 22px;
+}
+
+/* BERITA */
+.berita p {
+    padding: 22px 5px;
+    margin: 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 22px;
+}
+
+/* FOOTER */
+footer {
+    max-width: 700px;
+    margin: auto;
+    padding: 28px;
+    text-align: center;
+    background-color: #e3133b;
+    color: white;
+    font-size: 20px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 35px;
+    }
+
+    header p {
+        font-size: 17px;
+    }
+
+    main {
+        padding: 15px 12px;
+    }
+
+    .card img {
+        height: 260px;
+    }
+
+    .card p {
+        font-size: 19px;
+    }
+}
